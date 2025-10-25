@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Verheul — Social Designer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #121212;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1e1e1e;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ffcc00;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h2 {
+      color: #ffcc00;
+      border-bottom: 2px solid #ffcc00;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .project {
+      margin-bottom: 40px;
+    }
+    .contact a {
+      color: #ffcc00;
+      text-decoration: none;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #1e1e1e;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Luna Verheul — Social Designer</h1>
+    <p>Ik ben Luna, derdejaars student Design for Change & Innovation aan HKU.<br>
+    Met mijn ontwerpen wil ik betekenisvolle verandering brengen in de maatschappij.</p>
+  </header>
+
+  <section>
+    <h2>Projecten</h2>
+
+    <div class="project">
+      <h3>Reinaerde, de Heygraeff</h3>
+      <p>Onderzoek naar hoe jongeren enthousiast kunnen worden gemaakt voor een toekomst in de zorg.</p>
+    </div>
+
+    <div class="project">
+      <h3>Expo 1 + 1</h3>
+      <p>Expositie over eigen fascinatie, Keuzestress, met behulp van creatieve technologie.</p>
+    </div>
+
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:2004lunaeva@gmail.com">2004lunaeva@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/luna-verheul-040032356/" target="_blank">linkedin.com/in/luna-verheul-040032356</a></p>
+    <p>Telefoon: <a href="tel:+31641673960">+31 6 41673960</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Luna Verheul
+  </footer>
+
+</body>
+</html>
